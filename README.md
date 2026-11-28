@@ -23,7 +23,7 @@
 
 ### WebAssembly 与浏览器运行时
 
-- **[lyco-engine](https://github.com/lilyco-42/lyco-engine)** · 仓库包含两套工具。yuzu 用 Rust 和 WASM 在浏览器里运行视觉小说，支持按需加载资源、剧情分支和存档。根目录的 `lyco` CLI 用声明式模板生成跨平台项目骨架。[引擎说明](https://github.com/lilyco-42/lyco-engine/tree/main/engine) · [发布记录](https://github.com/lilyco-42/lyco-engine/releases)
+- **[yuzu-engine](https://github.com/lilyco-42/yuzu-engine)** · 基于 Rust 和 WebAssembly 的浏览器视觉小说引擎，支持按需加载资源、剧情分支和存档。[发布记录](https://github.com/lilyco-42/yuzu-engine/releases)
 - **[Clings](https://github.com/lilyco-42/clings)** · C 语言交互练习平台，支持浏览器内 WASM 编译和服务端 GCC/Clang 编译。[PyPI 安装包](https://pypi.org/project/clings-win/)
 
 ### 跨平台适配与发布
