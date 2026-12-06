@@ -1,4 +1,4 @@
-# Haoyu Zhou · lilyco-42
+# John rain · lilyco-42
 
 **软件开发者 · AI 应用、开发者工具与跨平台软件**
 
