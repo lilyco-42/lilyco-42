@@ -1,0 +1,32 @@
+# lilyco / ly* 生态路线图关联仓白名单（规则 B：关键路径纳入）
+#
+# 判据（可机械执行，见 docs/GOVERNANCE.md §2）：
+#   - 被 P0/P1 需求或 ECOSYSTEM_ROADMAP P1-P3 直接点名；
+#   - 是端侧 / 安卓 / 模型后端的可核实必需依赖（需文档或代码证据）；
+#   - 本季度有 P0/P1 item 落在该仓。
+# 本清单由人工确认后维护；scripts/audit-active-unlinked.sh 消费它做每周巡检。
+# 注意：行内注释需另起一行，脚本按整行做精确匹配。
+
+# ECOSYSTEM_ROADMAP.md 直接点名
+lilyco
+lystack
+lyco_agent
+lyco-scaffold
+mpkg-registry
+lilyco-mpkg
+cache-node
+bitnet-rs
+
+# README 代表项目 / 已证实的关键路径
+yuzu-engine
+clings
+dsh-termux
+kuake-studio
+rembg-ui
+letsgal-ai
+
+# 已证实的必需依赖
+# lyco-router: lyco_agent/distribution/README.md —— 分发管线模型后端
+lyco-router
+# a7a-npu-cli: ECOSYSTEM_ROADMAP P0-4 端侧 A7A 板
+a7a-npu-cli

@@ -40,6 +40,12 @@
 
 我想让一个人也能在自己的电脑上搭起原本得靠一整套平台才能跑的自动化。模型可以换，数据能留在本地，每一步都能查，也能停。这是我想长久做下去的事。
 
+## 范围说明
+
+本主页展示的是**代表项目**，不等于 `lilyco` / `ly*` 生态路线图的完整范围。路线图 item 的必填字段与范围规则见 [docs/GOVERNANCE.md](docs/GOVERNANCE.md)；生态口径以 [`lilyco/docs/ECOSYSTEM_ROADMAP.md`](https://github.com/lilyco-42/lilyco/blob/main/docs/ECOSYSTEM_ROADMAP.md) 为准。
+
+范围采用 **B + C**：按 P0/P1 关键路径与已证实的必需依赖纳入（可机械判据），并每周巡检「活跃但未关联」的仓作为决策输入，不自动全纳组织下所有仓。
+
 ## 合作与联系
 
 - **招聘** · AI 应用工程、开发者工具、Rust 系统开发。

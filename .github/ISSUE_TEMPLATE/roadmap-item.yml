@@ -1,0 +1,70 @@
+name: '路线图 item'
+description: '向 lilyco / ly* 生态路线图新增一个受治理的 item（必填 Status / Priority / 起止日期 / 排期）'
+title: '[Roadmap item] '
+labels: ['roadmap']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本模板落实 `docs/GOVERNANCE.md`：所有路线图 item 必须带齐 5 组字段。
+        需求口径以 `lyco_agent/docs/requirements-baseline-2026-09-23.md` 为准；
+        生态口径以 `lilyco/docs/ECOSYSTEM_ROADMAP.md` 为准。
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: ['Todo', 'In progress', 'Done']
+      description: 关闭 item 前必须置为 Done
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: ['P0 核心', 'P1 重要', 'P2 归档']
+    validations:
+      required: true
+  - type: input
+    id: start_date
+    attributes:
+      label: Start date
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+  - type: input
+    id: target_date
+    attributes:
+      label: Target date
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+  - type: dropdown
+    id: schedule_type
+    attributes:
+      label: 排期类型
+      options: ['Sprint', 'Quarter']
+      description: Sprint 为两周，自 2026-09-28 起；Quarter 取 2026 Q4 / 2027 Q1 / 2027 Q2
+    validations:
+      required: true
+  - type: input
+    id: schedule_value
+    attributes:
+      label: 排期值
+      description: 'Sprint 填起始日期 YYYY-MM-DD（两周窗口）或 S1/S2...；Quarter 填 2026 Q4 等'
+      placeholder: '2026-09-28 或 2026 Q4'
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: 交付物与验收标准
+      description: 写明可核验的产出与完成条件
+    validations:
+      required: true
+  - type: input
+    id: baseline_ref
+    attributes:
+      label: 口径依据
+      description: 'requirements-baseline 或 ECOSYSTEM_ROADMAP 的章节/链接'
+    validations:
+      required: true
