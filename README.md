@@ -18,7 +18,7 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://lain42.top">lain42.top</a> · <a href="https://github.com/Lyco-team">Lyco-team</a> · WeChat: Lilyco42</p>
+<p align="center"><a href="https://lain42.top">lain42.top</a> · <a href="https://github.com/Lyco-team">Lyco-team</a> · QQ: <code>1957374829</code> · WeChat: <code>lilyco42</code> · <a href="https://x.com/lilyco42_42">X: @lilyco42_42</a> · <a href="https://t.me/Goth_DongHaitang">TG: @Goth_DongHaitang</a></p>
 
 <h2 align="center">Projects · 项目</h2>
 
@@ -36,6 +36,17 @@
   <a href="https://github.com/lilyco-42/kuake-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pin-kuake-studio-dark.svg"><img alt="kuake-studio" src="assets/cards/pin-kuake-studio-light.svg"></picture></a>
   <a href="https://github.com/lilyco-42/letsgal-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pin-letsgal-ai-dark.svg"><img alt="letsgal-ai" src="assets/cards/pin-letsgal-ai-light.svg"></picture></a>
 </p>
+
+<h2 align="center">Contact & Community · 联系与交流</h2>
+
+<div align="center">
+
+| 个人 QQ（兰雀） | Lilyco 开发交流群 | Lilyco 粉丝群 3 | Lilyco 卫戍协议群 2 |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/contact/qq-personal.jpg" alt="个人 QQ 1957374829" width="180" /> | <img src="assets/contact/qq-group-dev.jpg" alt="Lilyco 开发交流群 1007404002" width="180" /> | <img src="assets/contact/qq-group-fans3.jpg" alt="Lilyco 粉丝群3 1025622267" width="180" /> | <img src="assets/contact/qq-group-weishu2.jpg" alt="Lilyco 卫戍协议群2 1105522922" width="180" /> |
+| `1957374829` | `1007404002` | `1025622267` | `1105522922` |
+
+</div>
 
 <h2 align="center">Stats · 数据</h2>
 
