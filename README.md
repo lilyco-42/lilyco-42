@@ -18,7 +18,7 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://lain42.top">lain42.top</a> · <a href="https://github.com/Lyco-team">Lyco-team</a> · QQ: <code>1957374829</code> · WeChat: <code>lilyco42</code> · <a href="https://x.com/lilyco42_42">X: @lilyco42_42</a> · <a href="https://t.me/Goth_DongHaitang">TG: @Goth_DongHaitang</a></p>
+<p align="center"><a href="https://lain42.top">lain42.top</a> · <a href="https://github.com/Lyco-team">Lyco-team</a> · QQ: <code>1957374829</code> · WeChat: <code>lilyco42</code> · <a href="https://x.com/lilyco42_42">X: @lilyco42_42</a> · <a href="https://t.me/Goth_DongHaitang">TG: @Goth_DongHaitang</a> · <a href="https://discord.gg/jkZSVqbCJ">Discord</a></p>
 
 <h2 align="center">Projects · 项目</h2>
 
